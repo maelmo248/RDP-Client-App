@@ -1,0 +1,13 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Bibliothèques FreeRDP : récupérées avec native/get-freerdp-libs.py (environ 76 Mo)
+app/src/main/jniLibs/
+native/__pycache__/
