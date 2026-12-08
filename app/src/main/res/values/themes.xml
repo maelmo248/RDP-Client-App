@@ -1,0 +1,14 @@
+<resources>
+    <!-- Thème de base : l'interface est entièrement dessinée en Jetpack Compose. -->
+    <style name="Theme.RDPClient" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:colorAccent">@color/brand_blue</item>
+    </style>
+
+    <!-- Écran de session : fond noir, plein écran, y compris sous l'encoche. -->
+    <style name="Theme.RDPClient.Session" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:colorAccent">@color/brand_blue</item>
+    </style>
+</resources>
